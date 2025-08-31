@@ -1,0 +1,1 @@
+Invoking command in '/sim_ws/src/build/waypoint_generator': CMAKE_PREFIX_PATH=/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros /usr/bin/cmake /sim_ws/src/waypoint_generator -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/waypoint_generator

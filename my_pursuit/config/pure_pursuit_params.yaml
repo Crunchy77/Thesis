@@ -1,0 +1,20 @@
+pure_pursuit:
+  ros__parameters:
+    waypoints_path: "/sim_ws/src/my_pursuit/racelines/example.csv"
+    odom_topic: "/ego_racecar/odom"
+    car_refFrame: "ego_racecar/base_link"
+    global_refFrame: "map"
+    drive_topic: "/drive"
+    rviz_current_waypoint_topic: "/current_waypoint"
+    rviz_lookahead_waypoint_topic: "/lookahead_waypoint"
+
+    min_lookahead: 0.5
+    max_lookahead: 3.0
+    lookahead_ratio: 8.0
+    K_p: 0.5
+    steering_limit: 25.0
+    velocity_percentage: 1.0
+
+waypoint_visualizer_node:
+  ros__parameters:
+    waypoints_path: "/sim_ws/src/my_pursuit/racelines/example.csv"

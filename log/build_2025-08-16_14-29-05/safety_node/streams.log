@@ -1,0 +1,40 @@
+[0.538s] Invoking command in '/sim_ws/src/build/safety_node': CMAKE_PREFIX_PATH=/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros /usr/bin/cmake /sim_ws/src/safety_node -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node
+[1.088s] -- The C compiler identification is unknown
+[1.306s] -- The CXX compiler identification is unknown
+[1.311s] -- Check for working C compiler: /usr/bin/cc
+[1.398s] -- Check for working C compiler: /usr/bin/cc -- broken
+[1.399s] -- Configuring incomplete, errors occurred!
+[1.399s] See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeOutput.log".
+[1.399s] See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeError.log".
+[1.413s] CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):
+[1.413s]   The C compiler
+[1.413s] 
+[1.414s]     "/usr/bin/cc"
+[1.414s] 
+[1.414s]   is not able to compile a simple test program.
+[1.414s] 
+[1.414s]   It fails with the following output:
+[1.414s] 
+[1.415s]     Change Dir: /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp
+[1.415s]     
+[1.415s]     Run Build Command(s):/usr/bin/make cmTC_9c3f0/fast && /usr/bin/make -f CMakeFiles/cmTC_9c3f0.dir/build.make CMakeFiles/cmTC_9c3f0.dir/build
+[1.415s]     make[1]: Entering directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'
+[1.415s]     Building C object CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o
+[1.416s]     /usr/bin/cc    -o CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o   -c /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.416s]     cc: internal compiler error: Segmentation fault signal terminated program cc1
+[1.426s]     Please submit a full bug report,
+[1.427s]     with preprocessed source if appropriate.
+[1.428s]     See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.
+[1.428s]     make[1]: *** [CMakeFiles/cmTC_9c3f0.dir/build.make:66: CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o] Error 4
+[1.428s]     make[1]: Leaving directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'
+[1.428s]     make: *** [Makefile:121: cmTC_9c3f0/fast] Error 2
+[1.428s]     
+[1.429s]     
+[1.429s] 
+[1.434s]   
+[1.434s] 
+[1.434s]   CMake will not be able to correctly generate this project.
+[1.435s] Call Stack (most recent call first):
+[1.435s]   CMakeLists.txt:2 (project)
+[1.435s] 
+[1.435s] 

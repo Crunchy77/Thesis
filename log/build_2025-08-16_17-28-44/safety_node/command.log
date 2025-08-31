@@ -1,0 +1,2 @@
+Invoking command in '/sim_ws/src/build/safety_node': /usr/bin/cmake /sim_ws/src/safety_node -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node
+Invoked command in '/sim_ws/src/build/safety_node' returned '1': /usr/bin/cmake /sim_ws/src/safety_node -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node

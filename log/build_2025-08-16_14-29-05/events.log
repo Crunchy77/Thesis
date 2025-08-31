@@ -1,0 +1,293 @@
+[0.000000] (-) TimerEvent: {}
+[0.004500] (f1tenth_gym_ros) JobQueued: {'identifier': 'f1tenth_gym_ros', 'dependencies': OrderedDict()}
+[0.005718] (gap_follow) JobQueued: {'identifier': 'gap_follow', 'dependencies': OrderedDict()}
+[0.005854] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict()}
+[0.005890] (safety_node) JobQueued: {'identifier': 'safety_node', 'dependencies': OrderedDict()}
+[0.005917] (scan_matching) JobQueued: {'identifier': 'scan_matching', 'dependencies': OrderedDict()}
+[0.005944] (stanley_avoidance) JobQueued: {'identifier': 'stanley_avoidance', 'dependencies': OrderedDict()}
+[0.005971] (wall_follow) JobQueued: {'identifier': 'wall_follow', 'dependencies': OrderedDict()}
+[0.005995] (waypoint_generator) JobQueued: {'identifier': 'waypoint_generator', 'dependencies': OrderedDict()}
+[0.006021] (f1tenth_gym_ros) JobStarted: {'identifier': 'f1tenth_gym_ros'}
+[0.040133] (gap_follow) JobStarted: {'identifier': 'gap_follow'}
+[0.052347] (pure_pursuit) JobStarted: {'identifier': 'pure_pursuit'}
+[0.071976] (safety_node) JobStarted: {'identifier': 'safety_node'}
+[0.096432] (scan_matching) JobStarted: {'identifier': 'scan_matching'}
+[0.103226] (-) TimerEvent: {}
+[0.112447] (stanley_avoidance) JobStarted: {'identifier': 'stanley_avoidance'}
+[0.137342] (wall_follow) JobStarted: {'identifier': 'wall_follow'}
+[0.156655] (waypoint_generator) JobStarted: {'identifier': 'waypoint_generator'}
+[0.206341] (-) TimerEvent: {}
+[0.307249] (-) TimerEvent: {}
+[0.407845] (-) TimerEvent: {}
+[0.511632] (-) TimerEvent: {}
+[0.581968] (gap_follow) JobProgress: {'identifier': 'gap_follow', 'progress': 'cmake'}
+[0.582968] (gap_follow) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/gap_follow', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/gap_follow'], 'cwd': '/sim_ws/src/build/gap_follow', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/gap_follow'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[0.593305] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'cmake'}
+[0.593937] (pure_pursuit) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/pure_pursuit', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/pure_pursuit'], 'cwd': '/sim_ws/src/build/pure_pursuit', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/pure_pursuit'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[0.612737] (safety_node) JobProgress: {'identifier': 'safety_node', 'progress': 'cmake'}
+[0.613235] (-) TimerEvent: {}
+[0.614237] (safety_node) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/safety_node', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node'], 'cwd': '/sim_ws/src/build/safety_node', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/safety_node'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[0.622667] (scan_matching) JobProgress: {'identifier': 'scan_matching', 'progress': 'cmake'}
+[0.627302] (scan_matching) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/scan_matching', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/scan_matching'], 'cwd': '/sim_ws/src/build/scan_matching', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/scan_matching'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[0.713643] (-) TimerEvent: {}
+[0.814929] (-) TimerEvent: {}
+[0.925187] (-) TimerEvent: {}
+[1.025953] (-) TimerEvent: {}
+[1.115315] (wall_follow) JobProgress: {'identifier': 'wall_follow', 'progress': 'cmake'}
+[1.116037] (wall_follow) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/wall_follow', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/wall_follow'], 'cwd': '/sim_ws/src/build/wall_follow', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/wall_follow'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[1.128998] (waypoint_generator) JobProgress: {'identifier': 'waypoint_generator', 'progress': 'cmake'}
+[1.129329] (-) TimerEvent: {}
+[1.144638] (waypoint_generator) Command: {'cmd': ['/usr/bin/cmake', '/sim_ws/src/waypoint_generator', '-DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/waypoint_generator'], 'cwd': '/sim_ws/src/build/waypoint_generator', 'env': OrderedDict([('HOSTNAME', 'c4c91f129b23'), ('SHLVL', '1'), ('HOME', '/root'), ('OLDPWD', '/sim_ws/src/f1tenth_gym_ros'), ('COLCON_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install'), ('ROS_DISTRO', 'foxy'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', 'novnc:0.0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros'), ('PWD', '/sim_ws/src/build/waypoint_generator'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros')]), 'shell': False}
+[1.151425] (gap_follow) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.155747] (pure_pursuit) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.164890] (safety_node) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.168418] (scan_matching) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.229774] (-) TimerEvent: {}
+[1.275205] (pure_pursuit) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.285429] (pure_pursuit) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.320328] (gap_follow) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.329373] (gap_follow) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.329684] (-) TimerEvent: {}
+[1.362751] (pure_pursuit) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.365150] (pure_pursuit) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.365515] (pure_pursuit) StderrLine: {'line': b'  The C compiler\n'}
+[1.365715] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.365884] (pure_pursuit) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.366063] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.366268] (pure_pursuit) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.366448] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.366616] (pure_pursuit) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.366786] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.366962] (pure_pursuit) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp\n'}
+[1.369741] (pure_pursuit) StderrLine: {'line': b'    \n'}
+[1.370262] (pure_pursuit) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_a6d20/fast && /usr/bin/make -f CMakeFiles/cmTC_a6d20.dir/build.make CMakeFiles/cmTC_a6d20.dir/build\n'}
+[1.370469] (pure_pursuit) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'\n"}
+[1.370645] (pure_pursuit) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o\n'}
+[1.370810] (pure_pursuit) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o   -c /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.370980] (pure_pursuit) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.371164] (pure_pursuit) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.371351] (pure_pursuit) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.371525] (pure_pursuit) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.371702] (pure_pursuit) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_a6d20.dir/build.make:66: CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o] Error 4\n'}
+[1.371882] (pure_pursuit) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'\n"}
+[1.372060] (pure_pursuit) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_a6d20/fast] Error 2\n'}
+[1.372259] (pure_pursuit) StderrLine: {'line': b'    \n'}
+[1.372446] (pure_pursuit) StderrLine: {'line': b'    \n'}
+[1.372623] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.372802] (pure_pursuit) StderrLine: {'line': b'  \n'}
+[1.372997] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.377395] (pure_pursuit) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.377648] (pure_pursuit) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.377835] (pure_pursuit) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.378012] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.378206] (pure_pursuit) StderrLine: {'line': b'\n'}
+[1.378386] (scan_matching) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.378624] (pure_pursuit) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.378819] (pure_pursuit) StdoutLine: {'line': b'See also "/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeOutput.log".\n'}
+[1.379004] (pure_pursuit) StdoutLine: {'line': b'See also "/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeError.log".\n'}
+[1.382806] (safety_node) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.383369] (scan_matching) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.388069] (safety_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.406388] (pure_pursuit) CommandEnded: {'returncode': 1}
+[1.432223] (-) TimerEvent: {}
+[1.443251] (gap_follow) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.443730] (gap_follow) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.443977] (gap_follow) StderrLine: {'line': b'  The C compiler\n'}
+[1.444191] (gap_follow) StderrLine: {'line': b'\n'}
+[1.444383] (gap_follow) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.444559] (gap_follow) StderrLine: {'line': b'\n'}
+[1.444731] (gap_follow) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.444903] (gap_follow) StderrLine: {'line': b'\n'}
+[1.445075] (gap_follow) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.445272] (gap_follow) StderrLine: {'line': b'\n'}
+[1.445440] (gap_follow) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/gap_follow/CMakeFiles/CMakeTmp\n'}
+[1.445614] (gap_follow) StderrLine: {'line': b'    \n'}
+[1.445781] (gap_follow) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_980cf/fast && /usr/bin/make -f CMakeFiles/cmTC_980cf.dir/build.make CMakeFiles/cmTC_980cf.dir/build\n'}
+[1.445955] (gap_follow) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/gap_follow/CMakeFiles/CMakeTmp'\n"}
+[1.446127] (gap_follow) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_980cf.dir/testCCompiler.c.o\n'}
+[1.446293] (gap_follow) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_980cf.dir/testCCompiler.c.o   -c /sim_ws/src/build/gap_follow/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.446454] (gap_follow) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.446627] (gap_follow) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.446802] (gap_follow) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.446987] (gap_follow) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.454242] (gap_follow) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_980cf.dir/build.make:66: CMakeFiles/cmTC_980cf.dir/testCCompiler.c.o] Error 4\n'}
+[1.454549] (gap_follow) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/gap_follow/CMakeFiles/CMakeTmp'\n"}
+[1.454731] (gap_follow) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_980cf/fast] Error 2\n'}
+[1.454898] (gap_follow) StderrLine: {'line': b'    \n'}
+[1.455059] (gap_follow) StderrLine: {'line': b'    \n'}
+[1.455235] (gap_follow) StderrLine: {'line': b'\n'}
+[1.455394] (gap_follow) StderrLine: {'line': b'  \n'}
+[1.455541] (gap_follow) StderrLine: {'line': b'\n'}
+[1.455689] (gap_follow) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.455842] (gap_follow) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.456008] (gap_follow) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.456182] (gap_follow) StderrLine: {'line': b'\n'}
+[1.456352] (gap_follow) StderrLine: {'line': b'\n'}
+[1.456507] (gap_follow) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.456692] (gap_follow) StdoutLine: {'line': b'See also "/sim_ws/src/build/gap_follow/CMakeFiles/CMakeOutput.log".\n'}
+[1.456863] (gap_follow) StdoutLine: {'line': b'See also "/sim_ws/src/build/gap_follow/CMakeFiles/CMakeError.log".\n'}
+[1.475188] (safety_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.475925] (safety_node) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.476293] (safety_node) StdoutLine: {'line': b'See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeOutput.log".\n'}
+[1.476487] (safety_node) StdoutLine: {'line': b'See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeError.log".\n'}
+[1.489923] (safety_node) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.490342] (safety_node) StderrLine: {'line': b'  The C compiler\n'}
+[1.490551] (safety_node) StderrLine: {'line': b'\n'}
+[1.490736] (safety_node) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.490907] (safety_node) StderrLine: {'line': b'\n'}
+[1.491072] (safety_node) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.491271] (safety_node) StderrLine: {'line': b'\n'}
+[1.491449] (safety_node) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.491636] (safety_node) StderrLine: {'line': b'\n'}
+[1.491815] (safety_node) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp\n'}
+[1.492003] (safety_node) StderrLine: {'line': b'    \n'}
+[1.492212] (safety_node) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_9c3f0/fast && /usr/bin/make -f CMakeFiles/cmTC_9c3f0.dir/build.make CMakeFiles/cmTC_9c3f0.dir/build\n'}
+[1.492395] (safety_node) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'\n"}
+[1.492559] (safety_node) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o\n'}
+[1.492742] (safety_node) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o   -c /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.492950] (safety_node) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.501649] (safety_node) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.503213] (safety_node) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.504777] (safety_node) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.504990] (safety_node) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_9c3f0.dir/build.make:66: CMakeFiles/cmTC_9c3f0.dir/testCCompiler.c.o] Error 4\n'}
+[1.505199] (safety_node) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'\n"}
+[1.505362] (safety_node) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_9c3f0/fast] Error 2\n'}
+[1.505510] (safety_node) StderrLine: {'line': b'    \n'}
+[1.505674] (safety_node) StderrLine: {'line': b'    \n'}
+[1.505849] (safety_node) StderrLine: {'line': b'\n'}
+[1.506037] (safety_node) StderrLine: {'line': b'  \n'}
+[1.511316] (safety_node) StderrLine: {'line': b'\n'}
+[1.511551] (safety_node) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.511712] (safety_node) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.511866] (safety_node) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.512016] (safety_node) StderrLine: {'line': b'\n'}
+[1.512186] (safety_node) StderrLine: {'line': b'\n'}
+[1.512339] (scan_matching) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.512569] (scan_matching) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.512778] (scan_matching) StderrLine: {'line': b'  The C compiler\n'}
+[1.512944] (scan_matching) StderrLine: {'line': b'\n'}
+[1.515429] (scan_matching) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.515616] (scan_matching) StderrLine: {'line': b'\n'}
+[1.515782] (scan_matching) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.515944] (scan_matching) StderrLine: {'line': b'\n'}
+[1.516100] (scan_matching) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.516277] (scan_matching) StderrLine: {'line': b'\n'}
+[1.516432] (scan_matching) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/scan_matching/CMakeFiles/CMakeTmp\n'}
+[1.516587] (scan_matching) StderrLine: {'line': b'    \n'}
+[1.516744] (scan_matching) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_b8ba6/fast && /usr/bin/make -f CMakeFiles/cmTC_b8ba6.dir/build.make CMakeFiles/cmTC_b8ba6.dir/build\n'}
+[1.516902] (scan_matching) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/scan_matching/CMakeFiles/CMakeTmp'\n"}
+[1.517055] (scan_matching) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_b8ba6.dir/testCCompiler.c.o\n'}
+[1.517216] (scan_matching) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_b8ba6.dir/testCCompiler.c.o   -c /sim_ws/src/build/scan_matching/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.517361] (scan_matching) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.517503] (scan_matching) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.517641] (scan_matching) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.517779] (scan_matching) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.517923] (scan_matching) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_b8ba6.dir/build.make:66: CMakeFiles/cmTC_b8ba6.dir/testCCompiler.c.o] Error 4\n'}
+[1.518063] (scan_matching) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/scan_matching/CMakeFiles/CMakeTmp'\n"}
+[1.523319] (scan_matching) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_b8ba6/fast] Error 2\n'}
+[1.523515] (scan_matching) StderrLine: {'line': b'    \n'}
+[1.523665] (scan_matching) StderrLine: {'line': b'    \n'}
+[1.523811] (scan_matching) StderrLine: {'line': b'\n'}
+[1.523956] (scan_matching) StderrLine: {'line': b'  \n'}
+[1.524099] (scan_matching) StderrLine: {'line': b'\n'}
+[1.524258] (scan_matching) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.524403] (scan_matching) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.524544] (scan_matching) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.524687] (scan_matching) StderrLine: {'line': b'\n'}
+[1.524827] (scan_matching) StderrLine: {'line': b'\n'}
+[1.524963] (scan_matching) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.525131] (scan_matching) StdoutLine: {'line': b'See also "/sim_ws/src/build/scan_matching/CMakeFiles/CMakeOutput.log".\n'}
+[1.525438] (scan_matching) StdoutLine: {'line': b'See also "/sim_ws/src/build/scan_matching/CMakeFiles/CMakeError.log".\n'}
+[1.530818] (pure_pursuit) JobEnded: {'identifier': 'pure_pursuit', 'rc': 1}
+[1.536208] (-) TimerEvent: {}
+[1.536526] (gap_follow) JobEnded: {'identifier': 'gap_follow', 'rc': 'SIGINT'}
+[1.537071] (safety_node) JobEnded: {'identifier': 'safety_node', 'rc': 'SIGINT'}
+[1.538626] (scan_matching) JobEnded: {'identifier': 'scan_matching', 'rc': 'SIGINT'}
+[1.549320] (wall_follow) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.559508] (waypoint_generator) StdoutLine: {'line': b'-- The C compiler identification is unknown\n'}
+[1.638424] (-) TimerEvent: {}
+[1.738966] (-) TimerEvent: {}
+[1.841506] (-) TimerEvent: {}
+[1.854093] (wall_follow) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.867205] (wall_follow) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.870572] (waypoint_generator) StdoutLine: {'line': b'-- The CXX compiler identification is unknown\n'}
+[1.883176] (waypoint_generator) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.925509] (wall_follow) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.926204] (wall_follow) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.926507] (wall_follow) StderrLine: {'line': b'  The C compiler\n'}
+[1.926698] (wall_follow) StderrLine: {'line': b'\n'}
+[1.926859] (wall_follow) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.927008] (wall_follow) StderrLine: {'line': b'\n'}
+[1.927197] (wall_follow) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.927524] (wall_follow) StderrLine: {'line': b'\n'}
+[1.927744] (wall_follow) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.927944] (wall_follow) StderrLine: {'line': b'\n'}
+[1.928132] (wall_follow) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp\n'}
+[1.928631] (wall_follow) StderrLine: {'line': b'    \n'}
+[1.928940] (wall_follow) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_f3eaa/fast && /usr/bin/make -f CMakeFiles/cmTC_f3eaa.dir/build.make CMakeFiles/cmTC_f3eaa.dir/build\n'}
+[1.929164] (wall_follow) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp'\n"}
+[1.929379] (wall_follow) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o\n'}
+[1.929551] (wall_follow) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o   -c /sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.929737] (wall_follow) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.929914] (wall_follow) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.930084] (wall_follow) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.930274] (wall_follow) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.930453] (wall_follow) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_f3eaa.dir/build.make:66: CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o] Error 4\n'}
+[1.930626] (wall_follow) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp'\n"}
+[1.930801] (wall_follow) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_f3eaa/fast] Error 2\n'}
+[1.930977] (wall_follow) StderrLine: {'line': b'    \n'}
+[1.931205] (wall_follow) StderrLine: {'line': b'    \n'}
+[1.931394] (wall_follow) StderrLine: {'line': b'\n'}
+[1.931570] (wall_follow) StderrLine: {'line': b'  \n'}
+[1.931744] (wall_follow) StderrLine: {'line': b'\n'}
+[1.931930] (wall_follow) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.932413] (wall_follow) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.932612] (wall_follow) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.932786] (wall_follow) StderrLine: {'line': b'\n'}
+[1.932962] (wall_follow) StderrLine: {'line': b'\n'}
+[1.933151] (wall_follow) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.933359] (wall_follow) StdoutLine: {'line': b'See also "/sim_ws/src/build/wall_follow/CMakeFiles/CMakeOutput.log".\n'}
+[1.933544] (wall_follow) StdoutLine: {'line': b'See also "/sim_ws/src/build/wall_follow/CMakeFiles/CMakeError.log".\n'}
+[1.933722] (waypoint_generator) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- broken\n'}
+[1.934349] (waypoint_generator) StderrLine: {'line': b'CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):\n'}
+[1.934720] (waypoint_generator) StderrLine: {'line': b'  The C compiler\n'}
+[1.934906] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.935076] (waypoint_generator) StderrLine: {'line': b'    "/usr/bin/cc"\n'}
+[1.935258] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.935423] (waypoint_generator) StderrLine: {'line': b'  is not able to compile a simple test program.\n'}
+[1.935585] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.935732] (waypoint_generator) StderrLine: {'line': b'  It fails with the following output:\n'}
+[1.935907] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.936407] (waypoint_generator) StderrLine: {'line': b'    Change Dir: /sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeTmp\n'}
+[1.936630] (waypoint_generator) StderrLine: {'line': b'    \n'}
+[1.936785] (waypoint_generator) StderrLine: {'line': b'    Run Build Command(s):/usr/bin/make cmTC_939ca/fast && /usr/bin/make -f CMakeFiles/cmTC_939ca.dir/build.make CMakeFiles/cmTC_939ca.dir/build\n'}
+[1.936942] (waypoint_generator) StderrLine: {'line': b"    make[1]: Entering directory '/sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeTmp'\n"}
+[1.937091] (waypoint_generator) StderrLine: {'line': b'    Building C object CMakeFiles/cmTC_939ca.dir/testCCompiler.c.o\n'}
+[1.937265] (waypoint_generator) StderrLine: {'line': b'    /usr/bin/cc    -o CMakeFiles/cmTC_939ca.dir/testCCompiler.c.o   -c /sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeTmp/testCCompiler.c\n'}
+[1.937421] (waypoint_generator) StderrLine: {'line': b'    cc: internal compiler error: Segmentation fault signal terminated program cc1\n'}
+[1.937570] (waypoint_generator) StderrLine: {'line': b'    Please submit a full bug report,\n'}
+[1.937719] (waypoint_generator) StderrLine: {'line': b'    with preprocessed source if appropriate.\n'}
+[1.937867] (waypoint_generator) StderrLine: {'line': b'    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.\n'}
+[1.938015] (waypoint_generator) StderrLine: {'line': b'    make[1]: *** [CMakeFiles/cmTC_939ca.dir/build.make:66: CMakeFiles/cmTC_939ca.dir/testCCompiler.c.o] Error 4\n'}
+[1.939475] (waypoint_generator) StderrLine: {'line': b"    make[1]: Leaving directory '/sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeTmp'\n"}
+[1.939647] (waypoint_generator) StderrLine: {'line': b'    make: *** [Makefile:121: cmTC_939ca/fast] Error 2\n'}
+[1.939791] (waypoint_generator) StderrLine: {'line': b'    \n'}
+[1.939933] (waypoint_generator) StderrLine: {'line': b'    \n'}
+[1.940072] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.940232] (waypoint_generator) StderrLine: {'line': b'  \n'}
+[1.940376] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.940516] (waypoint_generator) StderrLine: {'line': b'  CMake will not be able to correctly generate this project.\n'}
+[1.940656] (waypoint_generator) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.940793] (waypoint_generator) StderrLine: {'line': b'  CMakeLists.txt:2 (project)\n'}
+[1.940935] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.941073] (waypoint_generator) StderrLine: {'line': b'\n'}
+[1.941233] (waypoint_generator) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.941400] (waypoint_generator) StdoutLine: {'line': b'See also "/sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeOutput.log".\n'}
+[1.941538] (-) TimerEvent: {}
+[1.946920] (waypoint_generator) StdoutLine: {'line': b'See also "/sim_ws/src/build/waypoint_generator/CMakeFiles/CMakeError.log".\n'}
+[1.962607] (waypoint_generator) JobEnded: {'identifier': 'waypoint_generator', 'rc': 'SIGINT'}
+[1.971782] (wall_follow) JobEnded: {'identifier': 'wall_follow', 'rc': 'SIGINT'}
+[2.020199] (f1tenth_gym_ros) JobEnded: {'identifier': 'f1tenth_gym_ros', 'rc': 'SIGINT'}
+[2.041691] (-) TimerEvent: {}
+[2.096038] (stanley_avoidance) JobEnded: {'identifier': 'stanley_avoidance', 'rc': 'SIGINT'}
+[2.110136] (-) EventReactorShutdown: {}

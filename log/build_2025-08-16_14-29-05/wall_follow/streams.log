@@ -1,0 +1,40 @@
+[0.979s] Invoking command in '/sim_ws/src/build/wall_follow': CMAKE_PREFIX_PATH=/sim_ws/src/f1tenth_gym_ros/install/f1tenth_gym_ros /usr/bin/cmake /sim_ws/src/wall_follow -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/wall_follow
+[1.409s] -- The C compiler identification is unknown
+[1.714s] -- The CXX compiler identification is unknown
+[1.727s] -- Check for working C compiler: /usr/bin/cc
+[1.785s] -- Check for working C compiler: /usr/bin/cc -- broken
+[1.786s] CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):
+[1.786s]   The C compiler
+[1.786s] 
+[1.786s]     "/usr/bin/cc"
+[1.786s] 
+[1.787s]   is not able to compile a simple test program.
+[1.787s] 
+[1.787s]   It fails with the following output:
+[1.787s] 
+[1.787s]     Change Dir: /sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp
+[1.788s]     
+[1.788s]     Run Build Command(s):/usr/bin/make cmTC_f3eaa/fast && /usr/bin/make -f CMakeFiles/cmTC_f3eaa.dir/build.make CMakeFiles/cmTC_f3eaa.dir/build
+[1.789s]     make[1]: Entering directory '/sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp'
+[1.789s]     Building C object CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o
+[1.789s]     /usr/bin/cc    -o CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o   -c /sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.789s]     cc: internal compiler error: Segmentation fault signal terminated program cc1
+[1.789s]     Please submit a full bug report,
+[1.789s]     with preprocessed source if appropriate.
+[1.790s]     See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.
+[1.790s]     make[1]: *** [CMakeFiles/cmTC_f3eaa.dir/build.make:66: CMakeFiles/cmTC_f3eaa.dir/testCCompiler.c.o] Error 4
+[1.790s]     make[1]: Leaving directory '/sim_ws/src/build/wall_follow/CMakeFiles/CMakeTmp'
+[1.790s]     make: *** [Makefile:121: cmTC_f3eaa/fast] Error 2
+[1.790s]     
+[1.791s]     
+[1.791s] 
+[1.791s]   
+[1.791s] 
+[1.792s]   CMake will not be able to correctly generate this project.
+[1.792s] Call Stack (most recent call first):
+[1.792s]   CMakeLists.txt:2 (project)
+[1.792s] 
+[1.792s] 
+[1.793s] -- Configuring incomplete, errors occurred!
+[1.793s] See also "/sim_ws/src/build/wall_follow/CMakeFiles/CMakeOutput.log".
+[1.793s] See also "/sim_ws/src/build/wall_follow/CMakeFiles/CMakeError.log".

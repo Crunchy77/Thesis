@@ -1,0 +1,40 @@
+[0.518s] Invoking command in '/sim_ws/src/build/pure_pursuit': /usr/bin/cmake /sim_ws/src/pure_pursuit -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/pure_pursuit
+[1.025s] -- The C compiler identification is unknown
+[1.381s] -- The CXX compiler identification is unknown
+[1.406s] -- Check for working C compiler: /usr/bin/cc
+[1.467s] -- Check for working C compiler: /usr/bin/cc -- broken
+[1.471s] CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):
+[1.471s]   The C compiler
+[1.472s] 
+[1.472s]     "/usr/bin/cc"
+[1.472s] 
+[1.472s]   is not able to compile a simple test program.
+[1.472s] 
+[1.472s]   It fails with the following output:
+[1.473s] 
+[1.473s]     Change Dir: /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp
+[1.473s]     
+[1.473s]     Run Build Command(s):/usr/bin/make cmTC_dd800/fast && /usr/bin/make -f CMakeFiles/cmTC_dd800.dir/build.make CMakeFiles/cmTC_dd800.dir/build
+[1.473s]     make[1]: Entering directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'
+[1.473s]     Building C object CMakeFiles/cmTC_dd800.dir/testCCompiler.c.o
+[1.474s]     /usr/bin/cc    -o CMakeFiles/cmTC_dd800.dir/testCCompiler.c.o   -c /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.474s]     cc: internal compiler error: Segmentation fault signal terminated program cc1
+[1.474s]     Please submit a full bug report,
+[1.474s]     with preprocessed source if appropriate.
+[1.474s]     See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.
+[1.478s]     make[1]: *** [CMakeFiles/cmTC_dd800.dir/build.make:66: CMakeFiles/cmTC_dd800.dir/testCCompiler.c.o] Error 4
+[1.481s]     make[1]: Leaving directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'
+[1.481s]     make: *** [Makefile:121: cmTC_dd800/fast] Error 2
+[1.481s]     
+[1.481s]     
+[1.481s] 
+[1.482s]   
+[1.482s] 
+[1.482s]   CMake will not be able to correctly generate this project.
+[1.482s] Call Stack (most recent call first):
+[1.482s]   CMakeLists.txt:2 (project)
+[1.482s] 
+[1.483s] 
+[1.483s] -- Configuring incomplete, errors occurred!
+[1.483s] See also "/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeOutput.log".
+[1.483s] See also "/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeError.log".

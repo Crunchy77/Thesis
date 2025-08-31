@@ -1,0 +1,32 @@
+CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):
+  The C compiler
+
+    "/usr/bin/cc"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp
+    
+    Run Build Command(s):/usr/bin/make cmTC_a6d20/fast && /usr/bin/make -f CMakeFiles/cmTC_a6d20.dir/build.make CMakeFiles/cmTC_a6d20.dir/build
+    make[1]: Entering directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'
+    Building C object CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o
+    /usr/bin/cc    -o CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o   -c /sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp/testCCompiler.c
+    cc: internal compiler error: Segmentation fault signal terminated program cc1
+    Please submit a full bug report,
+    with preprocessed source if appropriate.
+    See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.
+    make[1]: *** [CMakeFiles/cmTC_a6d20.dir/build.make:66: CMakeFiles/cmTC_a6d20.dir/testCCompiler.c.o] Error 4
+    make[1]: Leaving directory '/sim_ws/src/build/pure_pursuit/CMakeFiles/CMakeTmp'
+    make: *** [Makefile:121: cmTC_a6d20/fast] Error 2
+    
+    
+
+  
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:2 (project)
+
+

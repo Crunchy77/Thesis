@@ -1,0 +1,41 @@
+[0.520s] Invoking command in '/sim_ws/src/build/safety_node': /usr/bin/cmake /sim_ws/src/safety_node -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node
+[1.014s] -- The C compiler identification is unknown
+[1.181s] -- The CXX compiler identification is unknown
+[1.197s] -- Check for working C compiler: /usr/bin/cc
+[1.263s] -- Check for working C compiler: /usr/bin/cc -- broken
+[1.277s] CMake Error at /usr/share/cmake-3.16/Modules/CMakeTestCCompiler.cmake:60 (message):
+[1.277s]   The C compiler
+[1.278s] 
+[1.278s]     "/usr/bin/cc"
+[1.278s] 
+[1.278s]   is not able to compile a simple test program.
+[1.278s] 
+[1.278s]   It fails with the following output:
+[1.279s] 
+[1.279s]     Change Dir: /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp
+[1.279s]     
+[1.279s]     Run Build Command(s):/usr/bin/make cmTC_21b16/fast && /usr/bin/make -f CMakeFiles/cmTC_21b16.dir/build.make CMakeFiles/cmTC_21b16.dir/build
+[1.279s]     make[1]: Entering directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'
+[1.280s]     Building C object CMakeFiles/cmTC_21b16.dir/testCCompiler.c.o
+[1.280s]     /usr/bin/cc    -o CMakeFiles/cmTC_21b16.dir/testCCompiler.c.o   -c /sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp/testCCompiler.c
+[1.280s]     cc: internal compiler error: Segmentation fault signal terminated program cc1
+[1.284s]     Please submit a full bug report,
+[1.285s]     with preprocessed source if appropriate.
+[1.285s]     See <file:///usr/share/doc/gcc-9/README.Bugs> for instructions.
+[1.285s]     make[1]: *** [CMakeFiles/cmTC_21b16.dir/build.make:66: CMakeFiles/cmTC_21b16.dir/testCCompiler.c.o] Error 4
+[1.285s]     make[1]: Leaving directory '/sim_ws/src/build/safety_node/CMakeFiles/CMakeTmp'
+[1.285s]     make: *** [Makefile:121: cmTC_21b16/fast] Error 2
+[1.285s]     
+[1.286s]     
+[1.286s] 
+[1.286s]   
+[1.286s] 
+[1.286s]   CMake will not be able to correctly generate this project.
+[1.286s] Call Stack (most recent call first):
+[1.287s]   CMakeLists.txt:2 (project)
+[1.287s] 
+[1.287s] 
+[1.303s] -- Configuring incomplete, errors occurred!
+[1.303s] See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeOutput.log".
+[1.303s] See also "/sim_ws/src/build/safety_node/CMakeFiles/CMakeError.log".
+[1.321s] Invoked command in '/sim_ws/src/build/safety_node' returned '1': /usr/bin/cmake /sim_ws/src/safety_node -DCMAKE_INSTALL_PREFIX=/sim_ws/src/install/safety_node
