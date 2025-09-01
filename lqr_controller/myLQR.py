@@ -408,7 +408,7 @@ class LQR(Node):
 
 
     def plan(self, pose_x, pose_y, pose_theta, velocity, timestep=0.01,
-             matrix_q_1=0.999, matrix_q_2=0.00, matrix_q_3=0.0666, matrix_q_4=0.0,
+             matrix_q_1=0.999, matrix_q_2=0.00, matrix_q_3=0.0066, matrix_q_4=0.0,
              matrix_r=0.78, iterations=50, eps=0.001):
         """
         Plan control action given current vehicle state.
@@ -466,7 +466,7 @@ class LQR(Node):
         # Build Ackermann control message
         msg_out = AckermannDriveStamped()
         msg_out.drive.steering_angle = steer
-        msg_out.drive.speed = 1.4 * v   # scale reference speed
+        msg_out.drive.speed = 1.0 * v   # scale reference speed
         self.pub_drive.publish(msg_out)
 
         # Log debug info
